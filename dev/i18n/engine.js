@@ -22,7 +22,7 @@ function trCore(k){const d=I18N[LANG];if(Object.prototype.hasOwnProperty.call(d,
   if(k.includes(' ')){const ps=k.split(' '),out=ps.map(x=>JP_RE.test(x)?trCore2(x):x);if(out.every((x,i)=>x!==null))return out.join(' ');}
   TR_MISS.add(k);return k;}
 function trCore2(x){const d=I18N[LANG];if(Object.prototype.hasOwnProperty.call(d,x))return d[x];for(const p of TRP){const m=x.match(p.re);if(m)return p.v.replace(/\{(\d+)\}/g,(q,n)=>trPart(m[+n+1]));}return null;}
-function tr(s){if(LANG==='ja'||typeof s!=='string'||!JP_RE.test(s))return s;
+function tr(s){if(LANG==='ja'||typeof s!=='string'||s.length>600||!JP_RE.test(s))return s;
   const m=s.match(/^(\s*)([\s\S]*?)(\s*)$/),core=m[2].replace(/\s+/g,' ');
   let r=TRC.get(core);if(r===undefined){r=trCore(core);TRC.set(core,r);}
   return m[1]+r+m[3];}

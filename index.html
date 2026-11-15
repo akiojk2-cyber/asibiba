@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-o1mDdprsqEp73vnDFh49q4N95Y/3+5wCiUl9i/vwaWc=' 'sha256-35S6Ka3s2qbbWxja9Am0tJBLyaPR0ha6lGvfUk2kNNA=' 'sha256-vyKy7XxlAScEHD+X8/WgDo9NX9i0kldkt1joNJSOOSk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; frame-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <script>
 /* スマホ（みじかい へんが 600px みまん）では、はば600pxの がめんとして レイアウトし、ブラウザに がめんぴったりへ ちぢめて ひょうじさせる */
@@ -11,8 +13,6 @@
     m.setAttribute('content','width='+w+',user-scalable=no,viewport-fit=cover');}
   fit();addEventListener('orientationchange',function(){setTimeout(fit,100);});})();
 </script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
 <title>あそびば ゲーム</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -737,38 +737,38 @@ html,body{overflow:hidden;overscroll-behavior:none}
   <p class="sub">iPadを まんなかに おいて むかいあって あそぼう！</p>
   <div class="mhead">🧠 じっくり かんがえる</div>
   <div class="tiles g1">
-    <button class="tile" style="--c:#2f9c58" onclick="startOthello()"><span class="ti">⚫⚪</span><span class="tn">オセロ</span><span class="ts">はさんで ひっくりかえす</span></button>
-    <button class="tile" style="--c:#ff8a3d" onclick="startTTT()"><span class="ti">⭕❌</span><span class="tn">まるばつ</span><span class="ts">3つ ならべたら かち</span></button>
-    <button class="tile" style="--c:#2b5fd9" onclick="startC4()"><span class="ti">🔴🔵</span><span class="tn">よんもくならべ</span><span class="ts">4つ ならべたら かち</span></button>
-    <button class="tile" style="--c:#c0733a" onclick="startShogi()"><span class="ti">🦁</span><span class="tn">どうぶつしょうぎ</span><span class="ts">ライオンを つかまえろ</span></button>
-    <button class="tile" style="--c:#7a5230" onclick="startKShogi()"><span class="ti">☗</span><span class="tn">しょうぎ</span><span class="ts">ほんものの ルール</span></button>
-    <button class="tile" style="--c:#7b1e2b" onclick="startKoi()"><span class="ti">🎴</span><span class="tn">はなふだ こいこい</span><span class="ts">つきを あわせて やく</span></button>
-    <button class="tile" style="--c:#2f7d5a" onclick="startKt()"><span class="ti">🀄</span><span class="tn">ことば とりあい <span class="new">NEW</span></span><span class="ts">ことばを つくれ！</span></button>
-    <button class="tile" style="--c:#e07a2e" onclick="startJg()"><span class="ti">🎡</span><span class="tn">じんせい すごろく <span class="new">NEW</span></span><span class="ts">ルーレットで すすもう</span></button>
+    <button class="tile" style="--c:#2f9c58" data-call="startOthello"><span class="ti">⚫⚪</span><span class="tn">オセロ</span><span class="ts">はさんで ひっくりかえす</span></button>
+    <button class="tile" style="--c:#ff8a3d" data-call="startTTT"><span class="ti">⭕❌</span><span class="tn">まるばつ</span><span class="ts">3つ ならべたら かち</span></button>
+    <button class="tile" style="--c:#2b5fd9" data-call="startC4"><span class="ti">🔴🔵</span><span class="tn">よんもくならべ</span><span class="ts">4つ ならべたら かち</span></button>
+    <button class="tile" style="--c:#c0733a" data-call="startShogi"><span class="ti">🦁</span><span class="tn">どうぶつしょうぎ</span><span class="ts">ライオンを つかまえろ</span></button>
+    <button class="tile" style="--c:#7a5230" data-call="startKShogi"><span class="ti">☗</span><span class="tn">しょうぎ</span><span class="ts">ほんものの ルール</span></button>
+    <button class="tile" style="--c:#7b1e2b" data-call="startKoi"><span class="ti">🎴</span><span class="tn">はなふだ こいこい</span><span class="ts">つきを あわせて やく</span></button>
+    <button class="tile" style="--c:#2f7d5a" data-call="startKt"><span class="ti">🀄</span><span class="tn">ことば とりあい <span class="new">NEW</span></span><span class="ts">ことばを つくれ！</span></button>
+    <button class="tile" style="--c:#e07a2e" data-call="startJg"><span class="ti">🎡</span><span class="tn">じんせい すごろく <span class="new">NEW</span></span><span class="ts">ルーレットで すすもう</span></button>
   </div>
   <div class="mhead">⚡ わいわい からだを つかう</div>
   <div class="tiles g2">
-    <button class="tile wide" style="--c:#ff6f3c" onclick="startPiko()"><span class="ti">🔨</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ピコピコ たいけつ</span><span class="ts">たたくと まもれない！</span></span></button>
-    <button class="tile wide" style="--c:#c27c0e" onclick="startCup()"><span class="ti">💎</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ほうせき さがし</span><span class="ts">コップの どこに ある？</span></span></button>
-    <button class="tile wide" style="--c:#3b4fd8" onclick="startPuyo()"><span class="ti">🟢</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ころころ ドロップ</span><span class="ts">4つ つなげて けす！</span></span></button>
-    <button class="tile" style="--c:#0f8a5f" onclick="startSpd()"><span class="ti">🃏</span><span class="tn">スピード</span><span class="ts">はやく カードを だしきれ</span></button>
-    <button class="tile" style="--c:#e0a800" onclick="startHay()"><span class="ti">⚡</span><span class="tn">はやおし たいけつ</span><span class="ts">「いまだ！」で タッチ</span></button>
-    <button class="tile" style="--c:#e9546b" onclick="startTug()"><span class="ti">💪</span><span class="tn">つなひき れんだ</span><span class="ts">れんだで ひっぱれ</span></button>
-    <button class="tile" style="--c:#1f9fb8" onclick="startHockey()"><span class="ti">🏒</span><span class="tn">エアホッケー</span><span class="ts">ゴールに いれろ</span></button>
-    <button class="tile" style="--c:#8a6bd8" onclick="startJust()"><span class="ti">⏱️</span><span class="tn">ジャストタイム</span><span class="ts">ぴったりの びょうで タッチ</span></button>
-    <button class="tile" style="--c:#d96aa7" onclick="startMem()"><span class="ti">🐶</span><span class="tn">しんけい すいじゃく</span><span class="ts">おなじ どうぶつを さがせ</span></button>
-    <button class="tile" style="--c:#4a5bd6" onclick="startBey()"><span class="ti">🌀</span><span class="tn">ベイごま バトル <span class="new">NEW</span></span><span class="ts">ぶつけて はじきだせ！</span></button>
-    <button class="tile" style="--c:#1d2b5e" onclick="startInv()"><span class="ti">👾</span><span class="tn">インベーダー たいせん <span class="new">NEW</span></span><span class="ts">うって よけろ！</span></button>
-    <button class="tile" style="--c:#3e7d3a" onclick="startBm()"><span class="ti">💣</span><span class="tn">ばくだん たいせん <span class="new">NEW</span></span><span class="ts">ばくはつに まきこめ！</span></button>
+    <button class="tile wide" style="--c:#ff6f3c" data-call="startPiko"><span class="ti">🔨</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ピコピコ たいけつ</span><span class="ts">たたくと まもれない！</span></span></button>
+    <button class="tile wide" style="--c:#c27c0e" data-call="startCup"><span class="ti">💎</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ほうせき さがし</span><span class="ts">コップの どこに ある？</span></span></button>
+    <button class="tile wide" style="--c:#3b4fd8" data-call="startPuyo"><span class="ti">🟢</span><span style="display:flex;flex-direction:column;align-items:flex-start;gap:2px"><span class="tn">ころころ ドロップ</span><span class="ts">4つ つなげて けす！</span></span></button>
+    <button class="tile" style="--c:#0f8a5f" data-call="startSpd"><span class="ti">🃏</span><span class="tn">スピード</span><span class="ts">はやく カードを だしきれ</span></button>
+    <button class="tile" style="--c:#e0a800" data-call="startHay"><span class="ti">⚡</span><span class="tn">はやおし たいけつ</span><span class="ts">「いまだ！」で タッチ</span></button>
+    <button class="tile" style="--c:#e9546b" data-call="startTug"><span class="ti">💪</span><span class="tn">つなひき れんだ</span><span class="ts">れんだで ひっぱれ</span></button>
+    <button class="tile" style="--c:#1f9fb8" data-call="startHockey"><span class="ti">🏒</span><span class="tn">エアホッケー</span><span class="ts">ゴールに いれろ</span></button>
+    <button class="tile" style="--c:#8a6bd8" data-call="startJust"><span class="ti">⏱️</span><span class="tn">ジャストタイム</span><span class="ts">ぴったりの びょうで タッチ</span></button>
+    <button class="tile" style="--c:#d96aa7" data-call="startMem"><span class="ti">🐶</span><span class="tn">しんけい すいじゃく</span><span class="ts">おなじ どうぶつを さがせ</span></button>
+    <button class="tile" style="--c:#4a5bd6" data-call="startBey"><span class="ti">🌀</span><span class="tn">ベイごま バトル <span class="new">NEW</span></span><span class="ts">ぶつけて はじきだせ！</span></button>
+    <button class="tile" style="--c:#1d2b5e" data-call="startInv"><span class="ti">👾</span><span class="tn">インベーダー たいせん <span class="new">NEW</span></span><span class="ts">うって よけろ！</span></button>
+    <button class="tile" style="--c:#3e7d3a" data-call="startBm"><span class="ti">💣</span><span class="tn">ばくだん たいせん <span class="new">NEW</span></span><span class="ts">ばくはつに まきこめ！</span></button>
   </div>
   <div class="mhead">🪙 なつかしの だがしや ゲーム</div>
   <div class="tiles g3">
-    <button class="tile" style="--c:#b87333" onclick="startHj()"><span class="ti">🪙</span><span class="tn">10えん はじき</span><span class="ts">あなに おちずに ゴールへ</span></button>
-    <button class="tile" style="--c:#5b2d86" onclick="startRl()"><span class="ti">🎰</span><span class="tn">コイン ルーレット</span><span class="ts">マークに かけて まわせ</span></button>
-    <button class="tile" style="--c:#2e7d4f" onclick="startCk()"><span class="ti">🏎️</span><span class="tn">カーけし ずもう</span><span class="ts">ペンで はじいて おしだせ！</span></button>
-    <button class="tile" style="--c:#e8467a" onclick="startFb()"><span class="ti">🎈</span><span class="tn">ふうせん ドキドキ <span class="new">NEW</span></span><span class="ts">わったら まけ！</span></button>
+    <button class="tile" style="--c:#b87333" data-call="startHj"><span class="ti">🪙</span><span class="tn">10えん はじき</span><span class="ts">あなに おちずに ゴールへ</span></button>
+    <button class="tile" style="--c:#5b2d86" data-call="startRl"><span class="ti">🎰</span><span class="tn">コイン ルーレット</span><span class="ts">マークに かけて まわせ</span></button>
+    <button class="tile" style="--c:#2e7d4f" data-call="startCk"><span class="ti">🏎️</span><span class="tn">カーけし ずもう</span><span class="ts">ペンで はじいて おしだせ！</span></button>
+    <button class="tile" style="--c:#e8467a" data-call="startFb"><span class="ti">🎈</span><span class="tn">ふうせん ドキドキ <span class="new">NEW</span></span><span class="ts">わったら まけ！</span></button>
   </div>
-  <div class="menubtns"><button class="bgm-btn" id="howBtn" onclick="openHowto()">📖 あそびかた</button><button class="bgm-btn" id="bgmMenu" onclick="bgmToggle()">🎵 おんがく：オン</button><button class="bgm-btn langbtn" id="langBtn" onclick="pickLang()">🌐 にほんご</button></div><p class="menuver" translate="no">v36</p>
+  <div class="menubtns"><button class="bgm-btn" id="howBtn" data-call="openHowto">📖 あそびかた</button><button class="bgm-btn" id="bgmMenu" data-call="bgmToggle">🎵 おんがく：オン</button><button class="bgm-btn langbtn" id="langBtn" data-call="pickLang">🌐 にほんご</button></div><p class="menuver" translate="no">v37</p>
 </div></section>
 
 <!-- どうぶつしょうぎ -->
@@ -1150,7 +1150,7 @@ html,body{overflow:hidden;overscroll-behavior:none}
     ・外部への通信、広告、アカウント登録、個人情報の入力はありません。端末に残るのは、アプリ本体のファイルと「おんがくのオン・オフ」「ことば（言語）」の設定だけです。<br>
     ・新しい版は、Wi-Fiにつないで開き、一度閉じてからもう一度開くと反映されます。</div>
   <p class="credit">Created by 023</p>
-</div><button class="howclose" onclick="closeHowto()">とじる</button></div></div>
+</div><button class="howclose" data-call="closeHowto">とじる</button></div></div>
 
 <div class="modal" id="modal"><div class="mbox top" id="mTop"></div><div class="mbox" id="mBot"></div></div>
 
@@ -3608,6 +3608,10 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-act=bgm]'))bgmT
 ['touchend','click'].forEach(ev=>document.addEventListener(ev,()=>bgmStart(),{passive:true}));
 document.addEventListener('visibilitychange',()=>{document.hidden?bgmStop():bgmStart();});
 bgmLabel();
+
+/* ボタンの よびだし（HTMLに onclick を かかない：CSPで インラインの しょりを きんしするため） */
+const CALLS=new Set(["bgmToggle", "closeHowto", "openHowto", "pickLang", "startBey", "startBm", "startC4", "startCk", "startCup", "startFb", "startHay", "startHj", "startHockey", "startInv", "startJg", "startJust", "startKShogi", "startKoi", "startKt", "startMem", "startOthello", "startPiko", "startPuyo", "startRl", "startShogi", "startSpd", "startTTT", "startTug"]);
+document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('[data-call]');if(!el)return;const n=el.dataset.call;if(CALLS.has(n)&&typeof window[n]==='function')window[n]();});
 /*I18N-START*/
 /* ========== ことば（多言語） ==========
    にほんごの もじを そのまま キーにして、がめんの もじ・canvasの もじを ほんやくする */
@@ -3894,7 +3898,7 @@ function trCore(k){const d=I18N[LANG];if(Object.prototype.hasOwnProperty.call(d,
   if(k.includes(' ')){const ps=k.split(' '),out=ps.map(x=>JP_RE.test(x)?trCore2(x):x);if(out.every((x,i)=>x!==null))return out.join(' ');}
   TR_MISS.add(k);return k;}
 function trCore2(x){const d=I18N[LANG];if(Object.prototype.hasOwnProperty.call(d,x))return d[x];for(const p of TRP){const m=x.match(p.re);if(m)return p.v.replace(/\{(\d+)\}/g,(q,n)=>trPart(m[+n+1]));}return null;}
-function tr(s){if(LANG==='ja'||typeof s!=='string'||!JP_RE.test(s))return s;
+function tr(s){if(LANG==='ja'||typeof s!=='string'||s.length>600||!JP_RE.test(s))return s;
   const m=s.match(/^(\s*)([\s\S]*?)(\s*)$/),core=m[2].replace(/\s+/g,' ');
   let r=TRC.get(core);if(r===undefined){r=trCore(core);TRC.set(core,r);}
   return m[1]+r+m[3];}
@@ -3925,6 +3929,8 @@ function pickLang(){modal('🌐',LANGS.map(([k,nm])=>({label:nm,cls:k===LANG?'':
 /*I18N-END*/
 </script>
 <script>
+/* ほかの サイトの なかに うめこまれたら ひょうじしない（クリックジャッキング たいさく） */
+if(window.top!==window.self){document.documentElement.style.display='none';}
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload();}});window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js',{scope:'./',updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{});});}).catch(()=>{});});}
 </script>
 </body>

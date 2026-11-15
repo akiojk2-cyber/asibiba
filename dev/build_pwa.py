@@ -19,6 +19,8 @@ head='''<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src @@HASHES@@; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; frame-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <script>
 /* スマホ（みじかい へんが 600px みまん）では、はば600pxの がめんとして レイアウトし、ブラウザに がめんぴったりへ ちぢめて ひょうじさせる */
@@ -28,16 +30,23 @@ head='''<!doctype html>
     m.setAttribute('content','width='+w+',user-scalable=no,viewport-fit=cover');}
   fit();addEventListener('orientationchange',function(){setTimeout(fit,100);});})();
 </script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
 '''
 b=head+b[:mse]+'\n</head>\n<body>'+b[mse:].rstrip()+'''
 <script>
+/* ほかの サイトの なかに うめこまれたら ひょうじしない（クリックジャッキング たいさく） */
+if(window.top!==window.self){document.documentElement.style.display='none';}
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload();}});window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js',{scope:'./',updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{});});}).catch(()=>{});});}
 </script>
 </body>
 </html>
 '''
+import hashlib,base64
+hs=[]
+for sc in re.findall(r'<script>(.*?)</script>',b,re.S):
+    hs.append("'sha256-"+base64.b64encode(hashlib.sha256(sc.encode('utf8')).digest()).decode()+"'")
+assert len(hs)==b.count('<script'),'script tag mismatch'
+b=b.replace('@@HASHES@@',' '.join(hs))
+assert ' onclick=' not in b and "'unsafe-inline'; style" not in b.split('script-src')[1][:20]
 open('pwa/index.html','w',encoding='utf8').write(b)
 w=open('pwa/sw.js',encoding='utf8').read()
 

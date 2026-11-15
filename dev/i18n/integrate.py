@@ -1,5 +1,5 @@
 import re
-D='/tmp/claude-0/-home-claude/bb44f7ed-f9f2-508d-9f18-dca084f3f287/scratchpad/i18n/'
+D='/home/claude/work/i18n/'
 p='/home/claude/asobiba_web.html';s=open(p).read()
 eng='/*I18N-START*/'+open(D+'engine_full.js').read()+'/*I18N-END*/\n'
 if '/*I18N-START*/' in s:

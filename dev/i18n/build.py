@@ -1,5 +1,5 @@
 import json,re,sys
-D='/tmp/claude-0/-home-claude/bb44f7ed-f9f2-508d-9f18-dca084f3f287/scratchpad/i18n/'
+D='/home/claude/work/i18n/'
 keys=dict(json.load(open(D+'keys3.json')))
 L=['en','uk','zh','ko','es','pt'];I={l:{} for l in L};bad=[]
 for f in ['t1','t2','t3','t4','t5','t6']:
