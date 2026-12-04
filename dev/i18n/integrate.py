@@ -1,6 +1,6 @@
 import re
 D='/home/claude/work/i18n/'
-p='/home/claude/asobiba_web.html';s=open(p).read()
+p='/home/claude/build/asobiba_web.html';s=open(p).read()
 eng='/*I18N-START*/'+open(D+'engine_full.js').read()+'/*I18N-END*/\n'
 if '/*I18N-START*/' in s:
   s=re.sub(r'/\*I18N-START\*/.*?/\*I18N-END\*/\n',lambda m:eng,s,flags=re.S)

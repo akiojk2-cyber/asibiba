@@ -10,7 +10,7 @@ en:`<h2>📖 How to play</h2><h3>About this app</h3><ul>
 <li>Tap the game you want on the menu.</li>
 <li>Press the <b>?</b> button in a game to see how to play it.</li>
 <li>🏠 goes back to the menu, 🔄 starts over.</li>
-<li>🎵 turns music on and off. 🌐 changes the language.</li></ul>
+<li>🎵 turns music on and off. 🌐 changes the language.</li><li>📲 shows this app's QR code. Share it with friends (during a game, it is inside the ? button).</li></ul>
 <div class="parent"><b>For parents</b><br>
 ・Open it in Safari and tap Share → "Add to Home Screen" to use it like an app. Open it once while online and it will work offline afterwards.<br>
 ・There is no external communication, no ads, no account and no personal data input. Only the app files and the music and language settings are kept on the device.<br>
@@ -28,7 +28,7 @@ uk:`<h2>📖 Як грати</h2><h3>Про застосунок</h3><ul>
 <li>Торкнися гри в меню.</li>
 <li>Кнопка <b>?</b> у грі показує її правила.</li>
 <li>🏠 — до меню, 🔄 — почати спочатку.</li>
-<li>🎵 вмикає й вимикає музику. 🌐 змінює мову.</li></ul>
+<li>🎵 вмикає й вимикає музику. 🌐 змінює мову.</li><li>📲 показує QR-код застосунку. Поділися з друзями (під час гри — у кнопці ?).</li></ul>
 <div class="parent"><b>Для батьків</b><br>
 ・Відкрийте в Safari й натисніть «Поділитися» → «На початковий екран», щоб користуватися як застосунком. Достатньо один раз відкрити з інтернетом — далі працює офлайн.<br>
 ・Немає зовнішнього зв'язку, реклами, реєстрації чи введення особистих даних. На пристрої зберігаються лише файли застосунку та налаштування музики й мови.<br>
@@ -46,7 +46,7 @@ zh:`<h2>📖 玩法</h2><h3>关于这个应用</h3><ul>
 <li>在菜单里点想玩的游戏。</li>
 <li>游戏中的 <b>？</b> 按钮可以查看那个游戏的玩法。</li>
 <li>🏠 回到菜单，🔄 从头再来。</li>
-<li>🎵 切换音乐开关。🌐 切换语言。</li></ul>
+<li>🎵 切换音乐开关。🌐 切换语言。</li><li>📲 会显示这个应用的二维码。分享给朋友吧（游戏中在 ？ 按钮里）。</li></ul>
 <div class="parent"><b>致家长</b><br>
 ・用Safari打开，点“分享”→“添加到主屏幕”，就能像应用一样使用。联网打开一次后，之后可离线使用。<br>
 ・没有外部通信、广告、账号注册或个人信息输入。设备上只保存应用文件以及音乐和语言设置。<br>
@@ -64,7 +64,7 @@ ko:`<h2>📖 놀이 방법</h2><h3>이 앱에 대해</h3><ul>
 <li>메뉴에서 하고 싶은 게임을 터치해.</li>
 <li>게임 안의 <b>?</b> 버튼으로 그 게임의 놀이 방법을 볼 수 있어.</li>
 <li>🏠 는 메뉴로, 🔄 는 처음부터 다시.</li>
-<li>🎵 로 음악을 켜고 끌 수 있어. 🌐 로 언어를 바꿀 수 있어.</li></ul>
+<li>🎵 로 음악을 켜고 끌 수 있어. 🌐 로 언어를 바꿀 수 있어.</li><li>📲 로 이 앱의 QR코드가 나와. 친구에게 알려 줘 (게임 중에는 ? 안에 있어).</li></ul>
 <div class="parent"><b>보호자분께</b><br>
 ・Safari로 열고 공유 버튼 → "홈 화면에 추가"를 하면 앱처럼 쓸 수 있습니다. 처음 한 번 인터넷에 연결된 상태로 열면 이후에는 오프라인으로 작동합니다.<br>
 ・외부 통신, 광고, 계정 등록, 개인정보 입력이 없습니다. 기기에 남는 것은 앱 파일과 음악·언어 설정뿐입니다.<br>
@@ -82,7 +82,7 @@ es:`<h2>📖 Cómo jugar</h2><h3>Sobre esta app</h3><ul>
 <li>Toca en el menú el juego que quieras.</li>
 <li>El botón <b>?</b> dentro de un juego muestra cómo se juega.</li>
 <li>🏠 vuelve al menú, 🔄 reinicia.</li>
-<li>🎵 enciende y apaga la música. 🌐 cambia el idioma.</li></ul>
+<li>🎵 enciende y apaga la música. 🌐 cambia el idioma.</li><li>📲 muestra el código QR de la app. ¡Compártelo con tus amigos! (durante el juego, está dentro del botón ?).</li></ul>
 <div class="parent"><b>Para madres y padres</b><br>
 ・Ábrelo en Safari y toca Compartir → «Añadir a pantalla de inicio» para usarlo como una app. Ábrelo una vez con internet y después funcionará sin conexión.<br>
 ・No hay comunicación externa, anuncios, registro de cuentas ni datos personales. En el dispositivo solo quedan los archivos de la app y los ajustes de música e idioma.<br>
@@ -100,7 +100,7 @@ pt:`<h2>📖 Como jogar</h2><h3>Sobre o app</h3><ul>
 <li>Toque no jogo que quiser no menu.</li>
 <li>O botão <b>?</b> dentro do jogo mostra como jogar.</li>
 <li>🏠 volta ao menu, 🔄 recomeça.</li>
-<li>🎵 liga e desliga a música. 🌐 muda o idioma.</li></ul>
+<li>🎵 liga e desliga a música. 🌐 muda o idioma.</li><li>📲 mostra o QR code do app. Mostre aos amigos (durante o jogo, fica dentro do botão ?).</li></ul>
 <div class="parent"><b>Para os pais</b><br>
 ・Abra no Safari e toque em Compartilhar → «Adicionar à Tela de Início» para usar como app. Abra uma vez com internet e depois funciona offline.<br>
 ・Não há comunicação externa, anúncios, cadastro nem dados pessoais. No aparelho ficam só os arquivos do app e as configurações de música e idioma.<br>

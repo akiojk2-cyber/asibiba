@@ -3,3 +3,6 @@
 9003¦DEF¦ЗАХ¦防御¦방어¦DEF¦DEF
 9004¦Memory¦Пам'ять¦翻牌记忆¦짝 맞추기¦Memoria¦Jogo da memória
 9005¦● Circle¦● Коло¦● 圆形¦● 동그라미¦● Círculo¦● Círculo
+9006¦Share this app¦Поділитися застосунком¦分享这个应用¦앱 알려주기¦Compartir la app¦Compartilhar o app
+9007¦Share this app with friends¦Поділися з друзями¦把这个应用分享给朋友¦이 앱을 친구에게¦Comparte esta app con amigos¦Mostre este app aos amigos
+9008¦Scan it with a phone or tablet camera¦Скануй камерою телефона чи планшета¦用手机或平板的相机扫一扫¦스마트폰이나 태블릿 카메라로 찍어 봐¦Escanéalo con la cámara del móvil o la tableta¦Escaneie com a câmera do celular ou tablet
